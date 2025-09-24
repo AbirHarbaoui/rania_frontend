@@ -1,0 +1,555 @@
+/* NavbarAdmin.css - Version avec design blanc uniforme */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 76px; /* 2 cm */
+  transition: all 0.3s ease;
+}
+
+/* Styles pour le logo dans la navbar */
+.navbar-logo {
+  height: 50px;
+  width: auto;
+  margin-right: 15px;
+  object-fit: contain;
+}
+
+/* Left section - Logo and app name */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.app-brand {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 15px;
+}
+
+.app-brand h2 {
+  margin: 0;
+  color: #2d7d9a;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #2d7d9a;
+  cursor: pointer;
+  padding: 0.6rem;
+}
+
+/* Right section - All elements in one line */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+/* User info section */
+.user-info-container {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-right: 18px;
+  padding-right: 22px;
+  border-right: 2px solid #eaeaea;
+}
+
+.user-text-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #2d7d9a;
+  line-height: 1.3;
+}
+
+.user-role {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  text-transform: capitalize;
+}
+
+.user-photo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2d7d9a;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Quick actions */
+.quick-actions-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 22px;
+  border-right: 2px solid #eaeaea;
+  margin-right: 18px;
+}
+
+.quick-action-btn {
+  position: relative;
+  background: none;
+  border: none;
+  color: #2d7d9a;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.6rem;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.quick-action-btn:hover {
+  background-color: #f5f7fa;
+  color: #1a5276;
+  transform: translateY(-2px);
+}
+
+/* Notification button */
+.notification-btn {
+  position: relative;
+  background: none;
+  border: none;
+  color: #2d7d9a;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.6rem;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  margin-right: 18px;
+}
+
+.notification-btn:hover {
+  background-color: #f5f7fa;
+  color: #1a5276;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  background: none;
+  border: none;
+  color: #f39c12;
+  cursor: pointer;
+  font-size: 1.5rem;
+  padding: 0.6rem;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  margin-right: 18px;
+}
+
+.theme-toggle:hover {
+  background-color: #fef5e7;
+  transform: rotate(15deg);
+}
+
+/* User actions */
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 22px;
+  border-left: 2px solid #eaeaea;
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: #2d7d9a;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.6rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.6rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.profile-button:hover {
+  background-color: #f5f7fa;
+  color: #1a5276;
+}
+
+.logout-button:hover {
+  background-color: #fdecea;
+  color: #c0392b;
+}
+
+/* Notification badges */
+.notification-badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background-color: #e74c3c;
+  color: white;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.logout-modal {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 400px;
+  overflow: hidden;
+}
+
+.modal-header {
+  padding: 1.8rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.modal-header h3 {
+  margin: 0;
+  color: #2d7d9a;
+  font-size: 1.6rem;
+}
+
+.modal-body {
+  padding: 1.8rem;
+}
+
+.modal-body p {
+  margin: 0;
+  color: #5a6770;
+  line-height: 1.5;
+  font-size: 1.1rem;
+}
+
+.modal-footer {
+  padding: 1.5rem 1.8rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.2rem;
+  border-top: 1px solid #eaeaea;
+}
+
+.modal-btn {
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.modal-btn-cancel {
+  background-color: #f8f9fa;
+  color: #5a6770;
+}
+
+.modal-btn-cancel:hover {
+  background-color: #e9ecef;
+}
+
+.modal-btn-confirm {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.modal-btn-confirm:hover {
+  background-color: #c0392b;
+}
+
+/* Dark mode styles */
+.navbar.dark-mode {
+  background-color: #2c3e50;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar.dark-mode .app-brand h2 {
+  color: #ecf0f1;
+}
+
+.navbar.dark-mode .user-info-container {
+  border-right-color: #34495e;
+}
+
+.navbar.dark-mode .user-name {
+  color: #ecf0f1;
+}
+
+.navbar.dark-mode .user-role {
+  color: #bdc3c7;
+}
+
+.navbar.dark-mode .user-photo {
+  border-color: #3498db;
+}
+
+.navbar.dark-mode .quick-actions-container {
+  border-right-color: #34495e;
+}
+
+.navbar.dark-mode .quick-action-btn {
+  color: #ecf0f1;
+}
+
+.navbar.dark-mode .quick-action-btn:hover {
+  background-color: #34495e;
+  color: #3498db;
+}
+
+.navbar.dark-mode .notification-btn {
+  color: #ecf0f1;
+}
+
+.navbar.dark-mode .notification-btn:hover {
+  background-color: #34495e;
+  color: #3498db;
+}
+
+.navbar.dark-mode .theme-toggle {
+  color: #f1c40f;
+}
+
+.navbar.dark-mode .theme-toggle:hover {
+  background-color: #34495e;
+}
+
+.navbar.dark-mode .user-actions {
+  border-left-color: #34495e;
+}
+
+.navbar.dark-mode .profile-button {
+  color: #ecf0f1;
+}
+
+.navbar.dark-mode .profile-button:hover {
+  background-color: #34495e;
+  color: #3498db;
+}
+
+.navbar.dark-mode .logout-button {
+  color: #e74c3c;
+}
+
+.navbar.dark-mode .logout-button:hover {
+  background-color: #34495e;
+  color: #c0392b;
+}
+
+/* Loading state */
+.navbar-loading {
+  padding: 0 2rem;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 76px;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 0 1.8rem;
+  }
+  
+  .app-brand h2 {
+    font-size: 1.8rem;
+  }
+  
+  .navbar-logo {
+    height: 45px;
+  }
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    padding: 0 1.5rem;
+  }
+  
+  .user-name {
+    font-size: 1.1rem;
+  }
+  
+  .user-role {
+    font-size: 0.85rem;
+  }
+  
+  .quick-action-btn,
+  .notification-btn,
+  .theme-toggle,
+  .profile-button,
+  .logout-button {
+    font-size: 1.4rem;
+  }
+  
+  .navbar-logo {
+    height: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 76px;
+  }
+  
+  .mobile-menu-toggle {
+    display: block;
+  }
+  
+  .navbar-right {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  
+  .navbar-right.mobile-menu-open {
+    display: flex;
+  }
+  
+  .user-info-container,
+  .quick-actions-container,
+  .user-actions {
+    border: none;
+    padding: 0;
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+  }
+  
+  .user-info-container {
+    margin-bottom: 0.8rem;
+  }
+  
+  .user-text-info {
+    text-align: center;
+  }
+  
+  .notification-btn,
+  .theme-toggle {
+    margin: 0 auto;
+  }
+  
+  .navbar-logo {
+    height: 40px;
+  }
+  
+  .app-brand h2 {
+    font-size: 1.6rem;
+  }
+  
+  .user-photo {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 1.2rem;
+  }
+  
+  .app-brand h2 {
+    font-size: 1.4rem;
+  }
+  
+  .logout-modal {
+    width: 95%;
+    margin: 0 1rem;
+  }
+  
+  .user-photo {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .notification-btn,
+  .theme-toggle {
+    padding: 0.5rem;
+  }
+  
+  .navbar-logo {
+    height: 38px;
+    margin-right: 12px;
+  }
+  
+  .quick-action-btn,
+  .notification-btn,
+  .theme-toggle,
+  .profile-button,
+  .logout-button {
+    font-size: 1.3rem;
+    padding: 0.5rem;
+  }
+  
+  .modal-header {
+    padding: 1.5rem;
+  }
+  
+  .modal-body {
+    padding: 1.5rem;
+  }
+  
+  .modal-footer {
+    padding: 1.2rem 1.5rem;
+  }
+  
+  .modal-btn {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}

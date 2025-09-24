@@ -1,0 +1,107 @@
+/* Styles pour le menu de navigation intégré */
+.integrated-nav-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.nav-icon {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+.nav-text {
+  font-weight: bold; /* Texte en gras */
+  color: #000; /* Texte en noir */
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Style pour l'élément actif */
+.nav-item.active {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.nav-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 15%;
+  width: 70%;
+  height: 3px;
+  background-color: #000; /* Soulignement noir */
+  border-radius: 2px;
+}
+
+.nav-item.active .nav-text {
+  color: #000; /* Assurer que le texte reste noir */
+}
+
+.nav-item.active .nav-icon {
+  color: #000; /* Icône noire pour l'élément actif */
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .integrated-nav-menu {
+    gap: 10px;
+  }
+  
+  .nav-text {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .integrated-nav-menu {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .nav-item {
+    padding: 6px 8px;
+  }
+  
+  .nav-text {
+    font-size: 11px;
+  }
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  /* ... autres styles existants ... */
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.app-brand {
+  margin-right: 30px; /* Espacement entre le logo et le menu */
+  /* ... autres styles existants ... */
+}

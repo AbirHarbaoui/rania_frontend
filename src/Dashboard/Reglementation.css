@@ -1,0 +1,397 @@
+/* Page Réglementation */
+.reglementation-page {
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* En-tête avec image de fond */
+.page-header {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.header-overlay {
+    background: rgba(0, 82, 147, 0.85);
+    color: white;
+    padding: 3rem;
+    text-align: center;
+    border-radius: 15px;
+    max-width: 900px;
+    margin: 0 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.header-overlay h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.header-overlay p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* Contenu principal */
+.reglementation-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+/* Sections PDF avec différentes couleurs */
+.pdf-section {
+    background: white;
+    margin-bottom: 2.5rem;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-left: 6px solid;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.pdf-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--section-color), transparent);
+}
+
+.pdf-section:nth-child(1) {
+    --section-color: #005293;
+    border-left-color: #005293;
+}
+
+.pdf-section:nth-child(2) {
+    --section-color: #0096d6;
+    border-left-color: #0096d6;
+}
+
+.pdf-section:nth-child(3) {
+    --section-color: #00a8e8;
+    border-left-color: #00a8e8;
+}
+
+.pdf-section:nth-child(4) {
+    --section-color: #0077b6;
+    border-left-color: #0077b6;
+}
+
+.pdf-section:nth-child(5) {
+    --section-color: #023e8a;
+    border-left-color: #023e8a;
+}
+
+.pdf-section:nth-child(6) {
+    --section-color: #03045e;
+    border-left-color: #03045e;
+}
+
+.pdf-section:nth-child(7) {
+    --section-color: #0077b6;
+    border-left-color: #0077b6;
+}
+
+.pdf-section h2 {
+    color: var(--section-color);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid #e9ecef;
+    font-weight: 700;
+    position: relative;
+}
+
+.pdf-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--section-color);
+}
+
+/* Articles avec dégradés de bleu */
+.article {
+    margin-bottom: 2rem;
+    padding: 1.8rem;
+    background: linear-gradient(135deg, #f8fbff 0%, #e6f2ff 100%);
+    border-radius: 12px;
+    border-left: 4px solid var(--article-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.article:nth-child(odd) {
+    --article-color: #005293;
+}
+
+.article:nth-child(even) {
+    --article-color: #0096d6;
+}
+
+.article:last-child {
+    margin-bottom: 0;
+}
+
+.article h3 {
+    color: var(--article-color);
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.article h3::before {
+    content: '📋';
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+.article ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.article li {
+    padding: 0.8rem 0;
+    font-size: 1.1rem;
+    color: #444;
+    position: relative;
+    padding-left: 2rem;
+    line-height: 1.6;
+    border-bottom: 1px solid rgba(0, 82, 147, 0.1);
+}
+
+.article li:last-child {
+    border-bottom: none;
+}
+
+.article li::before {
+    content: '▶';
+    color: var(--article-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 0.9rem;
+}
+
+/* Codage couleur amélioré */
+.color-coding {
+    margin: 1.5rem 0;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.color-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid;
+    transition: transform 0.3s ease;
+}
+
+.color-item:hover {
+    transform: translateX(5px);
+}
+
+.color-item:nth-child(1) {
+    border-left-color: #dc3545;
+}
+
+.color-item:nth-child(2) {
+    border-left-color: #ffc107;
+}
+
+.color-item:nth-child(3) {
+    border-left-color: #28a745;
+}
+
+.color-box {
+    width: 25px;
+    height: 25px;
+    border-radius: 5px;
+    margin-right: 1.5rem;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.color-box.red {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+}
+
+.color-box.yellow {
+    background: linear-gradient(135deg, #ffc107, #e0a800);
+}
+
+.color-box.green {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .page-header {
+        height: 350px;
+    }
+    
+    .header-overlay {
+        padding: 2rem;
+        margin: 0 1rem;
+    }
+    
+    .header-overlay h1 {
+        font-size: 2.2rem;
+    }
+    
+    .header-overlay p {
+        font-size: 1.1rem;
+    }
+    
+    .reglementation-content {
+        padding: 2rem 1rem;
+    }
+    
+    .pdf-section {
+        padding: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .pdf-section h2 {
+        font-size: 1.6rem;
+    }
+    
+    .article {
+        padding: 1.5rem;
+        margin-bottom: 1.8rem;
+    }
+    
+    .article h3 {
+        font-size: 1.2rem;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+    
+    .container {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-overlay h1 {
+        font-size: 1.8rem;
+    }
+    
+    .pdf-section {
+        padding: 1.5rem;
+    }
+    
+    .article {
+        padding: 1.2rem;
+    }
+    
+    .article li {
+        font-size: 1rem;
+        padding-left: 1.8rem;
+    }
+    
+    .color-item {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+    
+    .color-box {
+        margin-bottom: 0.8rem;
+        margin-right: 0;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.pdf-section {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.article {
+    animation: slideInLeft 0.6s ease-out;
+}
+
+/* Délais d'animation pour un effet séquentiel */
+.pdf-section:nth-child(1) { animation-delay: 0.1s; }
+.pdf-section:nth-child(2) { animation-delay: 0.2s; }
+.pdf-section:nth-child(3) { animation-delay: 0.3s; }
+.pdf-section:nth-child(4) { animation-delay: 0.4s; }
+.pdf-section:nth-child(5) { animation-delay: 0.5s; }
+.pdf-section:nth-child(6) { animation-delay: 0.6s; }
+.pdf-section:nth-child(7) { animation-delay: 0.7s; }
+
+/* Effets de survol améliorés */
+.pdf-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.article:hover {
+    transform: translateX(5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Scroll smooth */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sélection de texte */
+::selection {
+    background: rgba(0, 150, 214, 0.3);
+    color: #005293;
+}
